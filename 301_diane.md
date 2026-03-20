@@ -1,6 +1,6 @@
-# Elena Act 3
+# Diane Act 3
 
-## **Elena**
+## **Diane**
 
 The shift was over. The mission parameters had shifted from *Stabilize* to *Recharge*.
 
@@ -14,11 +14,11 @@ She was sitting in the back of the rig, her eyes fixed on a spot of dried blood 
 
 "The terminal is a tomb, Petrov," **High Cholesterol** yelled, his voice sounding like it was coming from the bottom of a well. "Grid's toasted. You’re better off staying in the rig."
 
-"Shift’s over," Elena said. Her voice didn't belong to her; it was a pre-recorded message. "Metra’s at 17:15. I have to go."
+"Shift’s over," Diane said. Her voice didn't belong to her; it was a pre-recorded message. "Metra’s at 17:15. I have to go."
 
 "You're a maniac," **Type II Diabetes** muttered, but he slowed the rig enough for her to roll out into the 104°F heat.
 
-She hit the pavement at a jog. Her internal processor was lagging. The sidewalk was a stream of incoming data that her brain could no longer sort.
+She hit the pavement at a jog. "*Plus vite,*" she whispered, the French syllable slipping out without her consent. Her internal processor was lagging. The sidewalk was a stream of incoming data that her brain could no longer sort.
 
 *Beep. Beep.*
 
@@ -26,7 +26,7 @@ She hit the pavement at a jog. Her internal processor was lagging. The sidewalk 
 
 **102.4°F.** A code blue on the floor wearing soaked rags.
 
-She didn't feel pity. She didn't feel horror. She just saw the codes. *401.9. 785.0. 780.2.* She side-stepped a collapse, her eyes already scanning for the next obstacle. She was a machine on a track, and the track led to the Ogilvie Concourse.
+She didn't feel pity. She didn't feel horror. She just saw the codes. *401.9. 785.0. 780.2.* She side-stepped a collapse, her eyes already scanning for the next obstacle. Another mis-step avoided. She was a machine on a track, and the track led to the Ogilvie Concourse.
 
 But the station was a bottleneck of stagnant heat. The air was a thick, humid curtain that her lungs couldn't quite part.
 
@@ -62,4 +62,4 @@ The debt wasn't gone—she could still feel it like a cold stone in her gut—bu
 
 Silence.
 
-Elena opened her eyes. The concourse was dim, lit only by the grey twilight filtering through the high windows. There was no medical data. No temperatures. No ICD-10 codes. There was only the stinging scent of ozone and the man beneath her, his eyes wide with a shock that felt exactly like her own.
+Diane opened her eyes. The concourse was dim, lit only by the grey twilight filtering through the high windows. There was no medical data. No temperatures. No ICD-10 codes. There was only the stinging scent of ozone and the man beneath her, his eyes wide with a shock that felt exactly like her own.

@@ -1,6 +1,6 @@
-# Sam Act 3
+# Baram Act 3
 
-## **Sam**
+## **Baram (Sam)**
 
 The strike had been silent.
 
@@ -18,7 +18,7 @@ It wasn't shrapnel.
 
 Sam reached out and picked up a tiny, silver-colored wheel. It was made of **polished steel**, no bigger than a grain of rice, with teeth so fine they looked like a hairbrush. Beside it lay a microscopic brass plate and a sliver of a ruby, glowing like a drop of fresh blood.
 
-These weren't parts of a weapon. They were too delicate. Too perfect. They were "useless" in a war, which meant they belonged to a world Sam hadn't seen in a very long time.
+21: These weren't parts of a weapon. They were too delicate. Too perfect. They were "useless" in a war, which meant they belonged to a world Sam hadn't seen in a very long time.
 
 He looked up. The "HVT" was looking at him, but his eyes weren't the eyes of a commander. They were wide, watery, and full of a hollow, private silence. The "Medic" was shaking, her hand resting on the man's chest as if she were trying to remember what a heartbeat felt like.
 
@@ -28,6 +28,6 @@ Sam held the tiny gear out in his palm. His voice was small, cutting through the
 
 "Is it over?" he asked.
 
-He meant the war. He meant the soldiers chasing his mother and the rockets in his dreams. But as he said it, he saw Michael Thorne flinch. He saw Elena Petrov’s eyes clear, the red numbers in her head finally turning to ash.
+He meant the war. He meant the soldiers chasing his mother and the rockets in his dreams. But as he said it, he saw Michael Thorne flinch. He saw Diane Petrov’s eyes clear, the red numbers in her head finally turning to ash.
 
 For a heartbeat, they were just three people on a dirty floor, looking at a broken watch.

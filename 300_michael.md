@@ -79,3 +79,5 @@ The Patek Philippe didn't just break; it died. The gears, those tiny, perfect go
 Silence.
 
 Michael Thorne lay on the floor of the underworld, his arm screaming, his watch dead. For the first time, he didn't look for a demon. He looked up at the woman slumped against him, and he saw a face.
+
+It was Diane.
