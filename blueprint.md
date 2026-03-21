@@ -87,6 +87,10 @@ In the heat and chaos of the station, her “rhythm” crashes. She is initially
 ### Epilogue
 *Diane works swiftly.* She is still efficient, but the “debt” no longer pilots her body. She still sees people's diagnoses, but now they have a face attached to them. She calls her mother.
 
+## Thoughts about other protagonists
+* Ray: She's familiar with the folktale of Reynard (Reginhard) the fox and finds his attempts to rename himself after the fox humorous despite Ray's seriousness.
+* Sam: She displays motherly concern that soon passes when she sees how capable he is.
+
 ---
 
 ## **Ray (Reginard) (The South Side)**
@@ -173,6 +177,9 @@ Michael’s personal assistant.
 ### Description
 A young man, soft-featured, trans (implied by the binder beneath his shirt). Efficient and quiet, he possesses the patience required to manage a "god."
 
+### Origin
+Hispanic, nationality TBD.
+
 ### The Shift
 He moves from being an “AI assistant” that Michael interacts with to a person with a name and a future. He follow Michael and the others down the stairs and is part of the group that gets rescued in the transit center.
 
@@ -257,13 +264,15 @@ Is this too much of a trope (the wild boy trope)? We need to examine this and se
 
 ## Ray as a transphobe
 
-I think there may be some interesting room to play on the whole "I'm Reginard", "No, he's actually just Ray" thing. What if Ray is the only one disgusted when he sees Gabriel's bindings? The world refuses to see him the way he sees himself, and likewise after Gabriel's reveal he refuses to see Gabriel as anything other than a woman in a suit (derogatorily referring to him as Gabriella to the other's disapproval). We probably need to plan some sort of reconcilliation between the two of them in Act III - perhaps Gabriel reaches out a hand to save Ray and Ray takes it. Maybe the divided group (Sam, Ray and Gabriel) are chased by rioters into a dead end and need to escape into a second story window. Sam and Gabriel can climb up but when Ray has trouble Gabriel reaches out a hand that Ray is reluctant to take. When Gabriel calls out "Reginard" he takes it and they help him up. Afterwards they call each other by their preferred names.
+I think there may be some interesting room to play on the whole "I'm Reginard", "No, he's actually just Ray" thing. What if Ray is the only one disgusted when he sees Gabriel's bindings? The world refuses to see him the way he sees himself, and likewise after Gabriel's reveal he refuses to see Gabriel as anything other than a woman in a suit. He derogatorily refers to him as Gabriella and Michael responds "You will refrain from being disrespectful to my assistant", to which Ray says "F*** you"). We probably need to plan some sort of reconcilliation between the two of them in Act III - perhaps Gabriel reaches out a hand to save Ray and Ray takes it. Maybe the divided group (Sam, Ray and Gabriel) are ~chased by rioters~ pushed by the flood into a dead end and need to escape into a second story window. Sam and Gabriel can climb up but when Ray has trouble Gabriel reaches out a hand that Ray is reluctant to take. When Gabriel calls out "Reginard" he takes it and they help him up. Afterwards he responds "Gabriel" and they call each other by their preferred names moving forward.
 
 Note that if Ray knew Michael was gay he would be similarly disgusted, but as Michael is almost completely asexual outside the epilogue it doesn't come up.
 
 ## Cassie and cards
 
-Cassie sees the world as a card game. We won't specify the specific game, just that it seems vaguely similar to poker. Every time she talks to a contact, she's drawing a card (or they're giving her cards). At the end of Act II she meets with a stranger and is dealt what appears to be a royal flush. She looks at the stranger who nods slowly at her. She says "This is too good of a hand not to play" (end scene). We see other instances of her gettings cards from contacts and playing them, all followed by the next Ray scene showing him hearing about a new conspiracy theory.
+Cassie sees the world as a card game. We won't specify the specific game, just that it seems vaguely similar to poker. Every time she talks to a contact, she's drawing a card (or they're giving her cards). At the end of Act II she meets with a stranger and is dealt what appears to be a royal flush. She looks at the stranger who nods slowly at her. She says "This is too good of a hand not to play" (end scene). Though the next scene we see her in the beginning of Act III she sees her brother on a TV screen on the wall behind the stranger. She thinks for a bit flipping a chip between her fingers before she says "I fold" and then pulls out her phone.
+
+We see other instances of her gettings cards from contacts and playing them, all followed by the next Ray scene showing him hearing about a new conspiracy theory.
 
 ## Rescue party
 
@@ -305,14 +314,68 @@ During his conducting he can only see the silhouettes of the buildings through t
 
 Michael is used to giving orders and being obeyed. When the group confront the rioters, Michael pushes past Ray and orders them to disperse. The rioters, enraged at being ordered around by a rich white man they see as part of the "shadow government", begin to attack and pursue the group. This "common enemy" solidifies the ragtag group and they are forced to flee together.
 
-This is when Gabriel gets injured (bruised, possibly broken ribs) and they are forced to flee. Though if Gabriel gets injured here, it would make further action scenes more difficult on her (particularly climbing into the second floor of the building and then helping Ray), so maybe we should move her injury to the flood phase.
+Sam notices this shift in the rioters earliest and reacts first (pulling Diane aside and yelling "gun"). Gabriel hears his cry and springs to protect Michael.
+
+This is when Gabriel gets injured ~(bruised, possibly broken ribs)~ (shot in the right shoulder while trying to protect Michael) and they are forced to flee. ~Though if Gabriel gets injured here, it would make further action scenes more difficult on her (particularly climbing into the second floor of the building and then helping Ray), so maybe we should move her injury to the flood phase.~ After losing their pursuers they remove his suit jacket + tie + button up shirt to find that Gabriel's injury is superficial. He doesn't completely "fill in" the shoulders of his suit. Diane had noticed that he was surprisingly mobile in that arm compared to where the hole appeared in the clothes.
 
 ## Ages of our characters
 
-We need to determine the ages of the main characters. I'm thinking Michael should be in his early 40s and Gabriel in his late 20s (for shipping reasons). Diane could be early to mid 30s. Ray is in is late 40s giving him a more jaded tone. Sam is around 9 years old.
+We need to determine the ages of the main characters. I'm thinking Michael should be in his early 40s and Gabriel in his late 20s (for shipping reasons he needs to be >= Michaels age/2 + 7). Diane could be early to mid 30s. Ray is in is late 40s giving him a more jaded tone. Sam is around 9 years old.
 
 ## Authority
 
 Of our group only Michael and Sam are the ones who are used to being in charge. Diane is used to following her "steps" and Ray follows his "quests". Gabriel naturally defers to Michael. This causes Michael and Sam to butt heads initially before Michael is forced to back down and admit that he doesn't have as much experience in survival situations.
 
 But Ray and Diane's passivity become issues later when only they have the skills needed to resolve some problem (TBD).
+
+## Suitability of names
+
+We need to review the last names of the protagonists, particularly Diane, to make sure that they are reasonable given their background.
+
+## Splitting Act III
+
+We really should split Act III into multiple parts in our notes. There's the riot, and then the flood.
+
+I'm not entirely sure what the characters are doing after the initial clash with rioters. I guess it's possible that the rioters were in the middle of clashing with police and the gunshot that hit Gabriel could have been the spark that effectively started a two-sided fire-fight. Then they would need to dodge police who feel authorized to use lethal force to disperse the crowd. The rioters are less of an issue, as they are disorganized and unlikely to recognize Michael from before. Though there could be "opportunists" among the rioters who don't want witnesses to their attempted looting. Perhaps Diane gets captured by a looter and rape is threatened (then rescued by Sam+Ray).
+
+## Thoughts on the size of the rescued party
+
+There's no need for them all to stay together the whole time. Sam and Michael naturally conflict, so they will tend to split up into at least two groups. Though the groups keep meeting back up (plus or minus supporting cast). Michael brings a group including Ray to go get a boat to escape to the other side of the river only to give up and meet back with the group once the flood makes it dangerous to be near the river. Meanwhile Sam and Diane have their group hide from the police and looters, only to find their position beginning to flood. Note that we also need the split that specifically puts Gabriel and Ray together *without* Michael, which is not something Michael or Gabriel would choose voluntarily (maybe? I think we need more background for Gabriel because he seems like he is getting promoted from background character).
+
+## Chekhov's MD
+
+If we're going to have Diane be a full MD (minus residency) then the law of conservation of detail says we're going to need to use it at some point. Or is it a Red Herring? So far she's just bandaging up Gabriel's fleshwound (with menstrual pads and duct tape, like Sam suggested?).
+
+Maybe there's a situation where Sam's survival instincts are wrong. The correct medical solution is not the obvious one. Something minor that would become major if they followed Sam's lead. This gives Diane a chance to assert herself and go beyond the steps provided for her. Though it's very hard to show something *not* happening, so unless it's something the reader is also expected to know we either need a control group or to fix it before it gets worse.
+
+In short, TBD.
+
+## Pacing question
+
+How to keep the story interesting when the characters are thwarted at every turn. Searching for a boat becomes impossible, hiding fails. We don't want the reader to get discouraged with the characters. 
+
+## Timing
+Monday -Thursday for Act I and Act II. Not much happens so we can skip time here.
+Act III starts on Friday and ends on Saturday. Epilogue is up to week later (two weeks after Act I).
+
+## Group Splits
+
+After Michael defends Gabriel from Ray, Michael moves to separate the group from Ray. Diane comes with him. Sam insists they shouldn't split up, but stays with Ray when no one listens. 
+
+This is when Diane's run-in with the looters happens. Michael is not used to looking after (or caring for anyone). Gabriel is accustomed to being 100% focused on Michael. They realize their mistake just in time to rescue her.
+
+Sam and Ray get into an argument about politics (immigrants taking our jobs). Sam storms off, but actually just keeps following Ray out of sight ready to step in when Ray needs help.
+
+So Ray does manage to pull off some friends from the rioters, but during the course of the story he moves apart from them and eventually leaves them behind due to his changing opinions of Sam and Gabriel (we really need that Gabriel+Sam+Ray section, don't we). This symbolizes his rejection of his previous paranoia and conspiracy theory mindset.
+
+A few people come to Diane for help during the course of the disaster, but leave shortly after being treated. This shows how her only "connections" comes through her work, but are all shallow. This will be contrasted with when she reunites with one of her coworkers who came looking for her after the disaster resolves.
+
+During the (Gabriel+Sam+Ray) section, Michael and Diane are stuck with Ray's friends. Ray's friends are not respectful to Gabriel, Sam,and Diane. Michael gets upset at them, causing group tension just as they're trying to reunite with the other group. When they reunite, Ray's friends suggest he split off with them (calls a few members slurs), but by then Ray looks uncomfortable and tells them to just go on ahead.
+
+How to Michael and Gabriel respond when they get reunited? Maybe Gabriel moves in for a hug but Michael dodges so that Gabriel ends up in his proper place (on his right hand side). That seems a little much for Gabriel, but then so did body-guard duty. The fact is we no *nothing* about Gabriel before the crack. In the non-magical version of some Michael sections we likely need to add more hints to how much Gabriel...respects...Michael.
+
+## Michael's epilogue
+
+Michael Thorne is a god among men.
+
+Michael looks out the window at the pouring rain. "Assistant, music" he says in his precise clipped voice. Then he pauses and turns to look at Gabriel. He says "Gabriel". Another pause. The pause grows long and although most of the heat outside has been washed away by the rain what little remains seems to leak color into their cheeks. "Music", Michael resumes and assumes his conductor pose. With slash of his hand lightning strikes, knocking down an abandoned warehouse. A sweep of his hand has the debris washed away. A gentle tap has grass and trees growing up next to a small pond. "A park I think", Michael says through a smile. Michael continues conducting his symphony of urban renewal, Gabriel by his side as always (this sentence needs work).
