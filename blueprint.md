@@ -300,3 +300,19 @@ With the rain having cooled the city and the rioters having dispersed the ending
 ## Michael's manic episode
 
 During his conducting he can only see the silhouettes of the buildings through the haze. As they dance it is at first light and jovial but soon grows more and more grotesque. The first "urban renewal" project has one of the dancing buildings reach down and pull a metallic skeleton out of the ground and then carefully sculpt it into place. The second project consists of one of the dancing buildings giving birth to another shadowy building and gently placing it on top of the building it is replacing. For the third and final project, one of the shadow building slowly vomits up a mass of shadows on the existing building and the shadows slowly form into the new luxury condos.
+
+## Cause of pursuit
+
+Michael is used to giving orders and being obeyed. When the group confront the rioters, Michael pushes past Ray and orders them to disperse. The rioters, enraged at being ordered around by a rich white man they see as part of the "shadow government", begin to attack and pursue the group. This "common enemy" solidifies the ragtag group and they are forced to flee together.
+
+This is when Gabriel gets injured (bruised, possibly broken ribs) and they are forced to flee. Though if Gabriel gets injured here, it would make further action scenes more difficult on her (particularly climbing into the second floor of the building and then helping Ray), so maybe we should move her injury to the flood phase.
+
+## Ages of our characters
+
+We need to determine the ages of the main characters. I'm thinking Michael should be in his early 40s and Gabriel in his late 20s (for shipping reasons). Diane could be early to mid 30s. Ray is in is late 40s giving him a more jaded tone. Sam is around 9 years old.
+
+## Authority
+
+Of our group only Michael and Sam are the ones who are used to being in charge. Diane is used to following her "steps" and Ray follows his "quests". Gabriel naturally defers to Michael. This causes Michael and Sam to butt heads initially before Michael is forced to back down and admit that he doesn't have as much experience in survival situations.
+
+But Ray and Diane's passivity become issues later when only they have the skills needed to resolve some problem (TBD).
