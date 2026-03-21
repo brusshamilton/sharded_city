@@ -18,10 +18,10 @@ The High Archon / Lucifer (The Morning Star).
 A world defined by total causality and frictionless grace. To Michael, the city is not a place of people, but a complex machine he conducts. The "help"—employees, servants, and contractors—are invisible entities whose only purpose is to ensure his world remains seamless. Everything he needs is ready before he even thinks to ask, and any messes are cleaned up by the time he turns back around, maintaining the illusion of a world that bends to his will without effort.
 
 ### Origin
-In his own mind, Michael is a self-made god who carved his empire out of nothing but sheer will and superior intellect. The objective reality is more grounded: he inherited a modest but solid real estate firm from his father. Through ruthless leveraging and a complete detachment from the human cost of his acquisitions, he transformed that foundation into the global financial juggernaut it is today. To maintain his internal divinity, he has completely scrubbed the "inheritance" from his personal narrative. He has a classical education, which is revealed in the way he talks, with allusions to classical literature and mythology.
+In his own mind, Michael is a self-made god who carved his empire out of nothing but sheer will and superior intellect. The objective reality is more grounded: he inherited a modest but solid real estate firm from his father. Through ruthless leveraging and a complete detachment from the human cost of his acquisitions, he transformed that foundation into the global financial juggernaut it is today. To maintain his internal divinity, he has completely scrubbed the "inheritance" from his personal narrative. He has a classical education, which is revealed in his tendency to use large words, knowledge of Latin, and allusions to classical literature and mythology.
 
 ### Motivation
-To maintain a state of "divine" order where nothing—not even a drop of sweat—is out of place. He is driven by a profound, if unconscious, fear of showing any weakness or uncertainty. The chaos of the uncontrolled world, the "human dross"—the noise, the sweat, and the messiness of being human is anathema to him. Every acquisition and "frictionless" interaction is a fortification against the messiness of being human. Michael never asks for help as that would show weakness. He knows what he wants and is willing to ask his Assistant to arrange it if his intentions were not already foreseen.
+To maintain a state where all remnants of human weakness are swept away. To do this he seeks to achieve a sort of "divine" order where nothing—not even a drop of sweat—is out of place. He is driven by a profound, if unconscious, fear of showing any weakness or uncertainty. The chaos of the uncontrolled world, the "human dross"—the noise, the sweat, and the messiness of being human is anathema to him. This drives him to be practically asexual, as he sees sex as the ultimate expression of human weakness and messiness (though if he were interested he would be gay). Every acquisition and "frictionless" interaction is a fortification against the messiness of being human. Michael never asks for help as that would show weakness. He knows what he wants and is willing to order his Assistant to arrange it if his intentions were not already foreseen.
 
 ### Hubris
 In Act II, he stands in his boardroom at 500 West Madison, "conducting" the city. To his eyes, the buildings dancing in the heat-haze move in response to his gestures. He literally "conducts" urban renewal - narrating to himself "the old community center has to go, we need another Starbucks", "no need for a supermarket when we can have another commercial tower", and finally "the old power plant is an eyesore, let's replace it with luxury condos" as the buildings crush the indicated buildings with their feet and draw out the new buildings from the ground. It is a moment of total ego, a manic episode where he truly believes he is the prime mover of the universe. This trance is only shattered by a single, human drop of sweat that dares to drip down his forehead.
@@ -195,7 +195,7 @@ They follow Michael and Gabriel down the stairs and form part of the group that 
 Ray’s sister; Influencer.
 
 ### Perspective (The Casino Floor)
-Morally detached. She doesn't see people at all. Just money and influence as “Chips” and any opportunities as “Bets.”
+Morally detached. She doesn't see people at all. Just money and influence as “Chips” and any opportunities as “hands in a card game”.
 
 ### The Act
 She is paid by an anonymous "Whale" (a terrorist organization) to “leak” the video that causes the riot. She is the one who eventually breaks the news to Ray, shattering his “Fox” persona.
@@ -232,4 +232,68 @@ She is paid by an anonymous "Whale" (a terrorist organization) to “leak” the
 | **Diane** | *Diane is a machine.* | *Diane works swiftly.* |
 | **Ray** | *Ray is annoyed.* | *Ray laughed at Cassie's joke.* |
 | **Baram** | *Baram is in trouble.* | *Sam was having fun.* |
+
+# Notes - not yet integrated
+
+## Michael gives a speech at a hall of mirrors
+
+He is giving a speech to a group of wealthy donors about TBD (efficient use of capital? Designing profitable cities?). He is oblivious to the fact that the hall of mirrors is a metaphor for how he sees other wealthy people as just distorted versions of himself. At the end of the talk, a short fat Michael asks him a question, which Michael answers in agreement.
+
+## How to show the irony of disconnectedness
+
+Everyone in the story is suffering from a lack of connection, yet they all have cell phones. We should play on that with them using their phones for purposes other than connection. Diane constantly checking the time or her calendar or her mortage balance (maybe she should call the bank's automated line to query her balance? That would give her the opportunity to see and consciously choose to do that over calling her mother.). Ray consuming conspiracy theories online, reading conspiracy newsletters in his email and ignoring emails from Cassie/old friends (or well meaning parole agents and social workers?).
+
+Using a cell phone for this theme doesn't make sense for Michael or Sam. Michael has his "observing from on high" thing and everything he wants is done almost magically or through conversations with Assistant. Though maybe Michael keeps financial news on in the background. Or maybe there are leisure activities that Michael takes part in that are nominally a way to connect with other people, but Michael just uses them to deny his own weakness or demonstrate his own superiority. Perhaps a tennis game that is portrayed as Michael against a ball machine. In the epilogue we can callback to this by having Gabriel refer to this as "his weekly tennis match with Mr. TBD".
+
+Sam doesn't carry a phone with him (fear of being tracked), but maybe there are other tools of connection (flyers, newspapers, etc) that he repurposes as part of his scavenging (the point is that the opportunity for connection is available but that using it doesn't fit in his perspective).
+
+## Why Sam is running around unsupervised
+
+Sam's mother is practically frozen with fear from the trauma of their past and the ongoing threat from ICE. She is unable to care for herself or Sam, so Sam is forced to take care of her. He leaves her in their apartment and goes out to find food and supplies for them. To be clear, Sam is not a thief. He uses his mother's money to buy things, but is a bit creative in how he does it (he's a kid, he doesn't have a bank account or a credit card). 
+
+That seems to leave room for an epilogue where Sam and his mother (which we should give a name) bond over their shared trauma and while the problems they face still exist, they are no longer unable to face them (Sam runs away from his trauma, his mother collapses under hers).
+
+Is this too much of a trope (the wild boy trope)? We need to examine this and see how it fits in the overall work. Perhaps his unique perspective is enough to make it fresh.
+
+## Ray as a transphobe
+
+I think there may be some interesting room to play on the whole "I'm Reginard", "No, he's actually just Ray" thing. What if Ray is the only one disgusted when he sees Gabriel's bindings? The world refuses to see him the way he sees himself, and likewise after Gabriel's reveal he refuses to see Gabriel as anything other than a woman in a suit. We probably need to plan some sort of reconcilliation between the two of them in Act III - perhaps Gabriel reaches out a hand to save Ray and Ray takes it. 
+
+Note that if Ray knew Michael was gay he would be similarly disgusted, but as Michael is almost completely asexual outside the epilogue it doesn't come up.
+
+## Cassie and cards
+
+Cassie sees the world as a card game. We won't specify the specific game, just that it seems vaguely similar to poker. Every time she talks to a contact, she's drawing a card (or they're giving her cards). At the end of Act II she meets with a stranger and is dealt what appears to be a royal flush. She looks at the stranger who nods slowly at her. She says "This is too good of a hand not to play" (end scene). We see other instances of her gettings cards from contacts and playing them, all followed by the next Ray scene showing him hearing about a new conspiracy theory.
+
+## Rescue party
+
+After the break, Ray identifies some of his fellow conspiracy theorists in the crowd and convinces a couple of them to come with him to safety (while others spurn him and accuse him of being a shill for the deep state). These form together with Diane, Michael, the two contractors, Gabriel, and Sam into a ragtag group of survivors. By my count that makes them 7 people, but I'm not sure if 12 might be better symbolically (what do you think?). It's possible a few people might cling to Diane because she is a medic, and lost children may follow Sam. But I think a group larger than 12 would be entirely too many people, so 7 might be preferred (should the contractors go off on their own, upset at being abandoned?). If we have a group of 12 then they will need to split up at some point due to circumstances beyond their control. This would give Gabriel and Ray time to reconcile, which is a plus. Though a group of 7 could just as easily be split. 
+
+I wonder if we should play into the ability to communicate in other languages as a draw for the group. Michael and Ray are incapable of this form of connection. I mean Michael speaks Latin, but that doesn't help him communicate with anyone. Diane's knowledge of French (native) and Spanish (studied in school) could be useful. Likewise Sam's knowledge of Arabic and Hebrew could be helpful in connecting with other survivors. The fact that other people are *more useful* than Michael would be particularly galling to him, creating some conflict.
+
+## Writing style
+
+When we write the work, for each chapter we will write two versions at the same time. In one version we will write the story as it is, with the magical realism. In the other version we will write the story as it is happening in reality, without the magical realism. We will then compare the two versions and make sure that they are consistent with each other and that both reflect the character's perspective and personality. 
+
+After the reader has read the magical version of the whole story we will offer them the option of reading the "real" version of the story.
+
+## Connections
+
+The primary theme of this work should be the stabilizing effect of connection on the human psyche, with a side of social commentary on the disconnects in modern society (e.g. social media, political polarization, etc.).
+
+## The Rescue
+
+We need to firm up what the rescue is about. What are they being saved from (rioters?). What is the true threat and how does that drive the plot of Act III? It can't just be the heat and the power outage, there has to be a (violent) initial incident that forces them to flee the building and become isolated from help (due to the draw bridges being stuck up?). Then the rest could be the survival of the now isolated group. Perhaps they get stuck on the side of the bridge with the more violent rioters and have to hide and scavenge for supplies and water until they can make their way to safety (perhaps ~stealing~ borrowing a boat to get to the other side?).
+
+Either way, a simple power outage won't do enough damage. I'm thinking a terrorist attack on the city's infrastructure (e.g. the bridges, the power grid, etc.) could be the cause of the chaos. Bombs damaging buildings and causing fires would allow use to explore non-human threats as well (e.g. the heat, the smoke, the collapsing buildings, etc.). Either way a Resident Evil type scenario with terrorists and misguided rioters filling the role of zombies seems like a good fit for the story we're trying to tell. Having the rioters replace the zombies seems like an interesting analogy given how they have effectively surrendered their thoughts to whatever story is pushed to them online. And yeah, our group will avoid, not fight, the rioters as they are just misled people. They don't personally run into any terrorists, but the risk of doing so is always present.
+
+But how do they deal with the heat? Maybe a rainstorm comes down (creating problems with flooding - which could be an interesting biblical reference if it happens *after* Michael says they need to find a boat). This can be made more ironic if the boat actually doesn't turn out to be necessary. It's an bit of an interesting twist on the "out of the frying pan and into the ~fire~ ocean" trope.
+
+I'm a bit concerned about the sudden rain being a bit of Deus Ex machina. Is there some way we can avoid that trope? And does it make sense for the rioters to switch from violent mobs to helpful citizens so quickly?
+
+Maybe the National Guard is called in to help with the rioters and then end up having to simultaneously deal with the flooding. The national guard can get things under control behind the scenes while our group deals with small pockets of rioters, the heat, and subsequent flooding. 
+
+## The Ending
+
+With the rain having cooled the city and the rioters having dispersed the ending is a bit of an anti-climax. They all awkwardly say goodbye to each other and go their separate ways (should there be a rainbow in the background?). It is not explicitly shown, but they do exchange contact information (as seen in Diane's epilogue scene where her phone now has contacts for Michael, Sam, and Ray).
 
