@@ -257,7 +257,7 @@ Is this too much of a trope (the wild boy trope)? We need to examine this and se
 
 ## Ray as a transphobe
 
-I think there may be some interesting room to play on the whole "I'm Reginard", "No, he's actually just Ray" thing. What if Ray is the only one disgusted when he sees Gabriel's bindings? The world refuses to see him the way he sees himself, and likewise after Gabriel's reveal he refuses to see Gabriel as anything other than a woman in a suit. We probably need to plan some sort of reconcilliation between the two of them in Act III - perhaps Gabriel reaches out a hand to save Ray and Ray takes it. 
+I think there may be some interesting room to play on the whole "I'm Reginard", "No, he's actually just Ray" thing. What if Ray is the only one disgusted when he sees Gabriel's bindings? The world refuses to see him the way he sees himself, and likewise after Gabriel's reveal he refuses to see Gabriel as anything other than a woman in a suit (derogatorily referring to him as Gabriella to the other's disapproval). We probably need to plan some sort of reconcilliation between the two of them in Act III - perhaps Gabriel reaches out a hand to save Ray and Ray takes it. Maybe the divided group (Sam, Ray and Gabriel) are chased by rioters into a dead end and need to escape into a second story window. Sam and Gabriel can climb up but when Ray has trouble Gabriel reaches out a hand that Ray is reluctant to take. When Gabriel calls out "Reginard" he takes it and they help him up. Afterwards they call each other by their preferred names.
 
 Note that if Ray knew Michael was gay he would be similarly disgusted, but as Michael is almost completely asexual outside the epilogue it doesn't come up.
 
@@ -297,3 +297,6 @@ Maybe the National Guard is called in to help with the rioters and then end up h
 
 With the rain having cooled the city and the rioters having dispersed the ending is a bit of an anti-climax. They all awkwardly say goodbye to each other and go their separate ways (should there be a rainbow in the background?). It is not explicitly shown, but they do exchange contact information (as seen in Diane's epilogue scene where her phone now has contacts for Michael, Sam, and Ray).
 
+## Michael's manic episode
+
+During his conducting he can only see the silhouettes of the buildings through the haze. As they dance it is at first light and jovial but soon grows more and more grotesque. The first "urban renewal" project has one of the dancing buildings reach down and pull a metallic skeleton out of the ground and then carefully sculpt it into place. The second project consists of one of the dancing buildings giving birth to another shadowy building and gently placing it on top of the building it is replacing. For the third and final project, one of the shadow building slowly vomits up a mass of shadows on the existing building and the shadows slowly form into the new luxury condos.
