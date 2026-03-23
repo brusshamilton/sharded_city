@@ -58,7 +58,7 @@ So Ray does manage to pull off some friends from the rioters, but during the cou
 
 A few people come to Diane for help during the course of the disaster, but leave shortly after being treated. This shows how her only "connections" comes through her work, but are all shallow. This will be contrasted with when she reunites with one of her coworkers who came looking for her after the disaster resolves.
 
-During the (Gabriel+Sam+Ray) section, Michael and Diane are stuck with Ray's friends. Ray's friends are not respectful to Gabriel, Sam, and Diane. Michael gets upset at them, causing group tension just as they're trying to reunite with the other group. When they reunite, Ray's friends suggest he split off with them (calls a few members slurs), but by then Ray looks uncomfortable and tells them to just go on ahead.
+During the (Gabriel+Sam+Ray) section, Michael and Diane are stuck with Ray's friends. Ray's friends are not respectful to Gabriel, Sam, and Diane. Michael gets upset at them, causing group tension just as they're trying to reunite with the other group. I'm thinking Michael can exploit his knowledge of the city *he built* here. While Ray's friends are discussing ditching, Michael is conducting with his right finger as he thinks. He asks them how old the building they are in is. They respond "About 10 years, why?". Michael says, "One of mine then". He asks Ray's friends to knock a hole in the wall so they can TBD (escape the flood? Reunite with Ray?). They refuse, asking "Why?" and "How?". And stating can't we just jump out of the window? The mass of people below who are also trying to escape the flood would break our fall (possibly injuring or killing them). Michael gets frustrated with this discussion and hurls an office chair against the wall, creating a hole. Michael momentarily grimaces with pain from the exertion before reforming his collected exterior. He then explains to Ray's surprised friends with a strained smile. "It turns out that if you put buildings close enough together, 'exterior' walls become an unnecessary expense - but don't tell the Fire Marshal I said that.". When they reunite, Ray's friends suggest Ray join them as they go their separate ways. They call a few members slurs - "We don't need to stay with this uptight prick, that bitch". Diane interjects "Hey". "-the raghead larva-". Sam pats his uncovered head and looks confused. "and the tran-". Michael coughs and gives them a piercing stare, but it is Ray that jumps to Gabriel's defense, saying "that was uncalled for" or you're "going to far". Ray's friends call him a TDB and run off by themselves.
 
 How do Michael and Gabriel respond when they get reunited? Maybe Gabriel moves in for a hug but Michael dodges so that Gabriel ends up in his proper place (on his right hand side). That seems a little much for Gabriel, but then so did body-guard duty. The fact is we know *nothing* about Gabriel before the crack. In the non-magical version of some Michael sections we likely need to add more hints to how much Gabriel respects Michael.
 
@@ -89,11 +89,37 @@ Of our group only Michael and Sam are the ones who are used to being in charge. 
 
 But Ray and Diane's passivity become issues later when only they have the skills needed to resolve some problem (TBD).
 
-### Ages of our characters
-We need to determine the ages of the main characters. I'm thinking Michael should be in his early 40s and Gabriel in his late 20s. Diane could be early to mid 30s. Ray is in his late 40s giving him a more jaded tone. Sam is around 9 years old.
+### A more fleshed out history
 
-### Suitability of names
-We need to review the last names of the protagonists, particularly Diane, to make sure that they are reasonable given their background.
+We need to flesh out the history of the characters before the break. We know a fair amount about Michael, Sam, and Ray. We know nothing about Diane or Gabriel. We need to add some details to their backstories to make them more interesting and to help explain their personalities and motivations.
+
+ We should figure out where Diane went to school, exactly how much debt she has, etc.
+
+ Likewise, I think Gabriel went to a business school to get his MBA and was hired straight out of school to work as Michael's assistant. He was ecstatic to be able to work with *the* Michael Thorne. But where did he go to school? Which country are his parents from (Brazil? - that would mean he might speak Portugese, subverting the expectation that he'd speak Spanish. But does that still fit his last name)? 
+
+Where does Ray come from. Is he a Chicago native?
+
+### Character appearances
+
+We need to decide what the characters look like if we want to be consistent in our descriptions. What color hair and eyes do they have? How is their hair styled? What do they typically wear and how does it reflect their personalities? Diane has her EMT uniform, so not much choice there, but I don't think shoes are part of the uniform. How does the clothing they wear change during the course of the story (either damage during Act III or differences between Act I and the Epilogue)?
+
+### Landmarks
+
+As we write the story we should take care to integrate actual Chicago landmarks for added realism. 
+
+### Ray is a prepper
+
+Ray keeps a small backpack of supplies (duct tape, water bottle, etc.). He's been preparing for a disaster like this for years.
+
+Ray eats a "never expires" protein bar during the disaster. He has what Sam thinks is food poisoning, but Diane diagnoses it as an allergic reaction. She looks at the bar with disgust commenting that there's no idea what's actually in it. Gabriel volunteers an EpiPen. Diane asks why he has it. Gabriel says "potato allergy". Diane starts to offer sympathy but then Gabriel says "Not mine" and looks meaningfully at Michael who shuffles uncomfortably. Diane says "pomme de terre" to herself and chuckles softly at the thought of how a lowly "Earth apple" could topple a mighty god.
+
+Protein bar ingredients - Whey protein, bulking agent, binder, preservative, natural and artificial flavors. After all, we know that Ray had a bad reaction to a binder earlier :D (sorry, not sorry).
+
+### The Story as an Allegory for class struggle
+
+The heat wave could symbolize the increasing oppression of the lower classes, which effectively triggers a communist revolution. The storm and flood could be a fascist counter-revolution that coincides with the deployment of the national guard. What would be a good way to symbolize the communist revolution is being successfull? I was thinking that the power coming back on could, but the power is tightly associated with the old regime. Maybe the heat lifting before the storm? That seems consistent. What if Michael/Gabriel trick the rioters into starting a fire (or Michael does it intentionally - "it's my city and I can burn it". Or both - Diane catches that Michael tricked the rioters and is disgusted by it), effectively bringing back the heat and cancelling the gains their "revolution" has made. We can then proceed with them going back to finding a boat and crossing the river into rescue (Where Michael vouches for them to the guards on the other side). Once the peak flood is over (though the rain is still fierce) they can borrow a "Duck Tours" boat and use it to cross the river. That gives them a "boat" that wouldn't be near the vulnerable river.
+
+We could explain the motivations for the terrorists in a Cassie section. And the terrorists could explain that it failed this time, but the city already seems to be headed into its next heat wave. This symbolizes the cyclical nature of the struggle between the classes. Likewise the relatively small changes made in epilogue symbolize the inability to make any lasting changes to the system.
 
 ## IV. Symbols & Motifs
 
