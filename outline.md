@@ -8,9 +8,9 @@
 * **The Catalyst:** Sam is chased by ICE (The Occupiers). He bolts across the street.  
 * **The Accident:** Michael’s town car swerves to miss Sam, crashing into a pillar.  
 * **The Perspectives:**  
+  * **Ray:** He films the wreck, speculating on a "false flag."  
   * **Michael:** A brief jolt, a flash of blue light (Diane's ambulance). He is whisked into a backup car. The "Void" remains intact.  
   * **Diane:** She treats the driver. She sees "Trauma Case" stats but doesn't look at the man's eyes.  
-  * **Ray:** He films the wreck, speculating on a "false flag."  
   * **Sam:** He hides, viewing the crash as a tactical distraction that saved his life.
 
 #### **Act II: The Erosion (The "Whale" and the Heat)**
