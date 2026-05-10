@@ -10,15 +10,15 @@
     - **Accent**: Neutral "Medical" English with a melodic, low-register lilt on vowels (French and Arabic remnants).
     - **Quirk**: Tapping a steady 60 BPM pulse on her thigh when stressed. Speaks French (*Plus vite*) under her breath.
     - **Gags**: Comparisons to House MD; dismissing diagnoses as "never Lupus."
-    - **Identity**: Sees herself as an efficient machine, but one riddled with "lag" and "debt."
+    - **Identity**: Treats herself like a machine to survive the physical and emotional toll, pushing forward regardless of exhaustion or trauma without thinking. (Note: Avoid using literal computer/robotic terminology like "algorithms," "subroutines," or "logic gates" to describe her thoughts).
 
 ## Perspective: The Rhythm Gauntlet
-Life is a high-stakes rhythm game. Patients are diagnoses (ICD-10 codes) and temperatures. She views her past as a series of "mis-steps." Her debt is a HUD in the corner of her eye, pulsing with her heart.
+Life is a high-stakes, stressful rhythm game. Patients are reduced to diagnoses (ICD-10 codes) and symptoms. She views her past as a series of "mis-steps." The world provides "prompts" she must perfectly execute to stay "on the beat." Her medical debt is a massive red HUD in the corner of her eye, pulsing with her heart.
 
 ## Key Plot Points
 - **Act I**: The bascule bridge. She is trapped at the river's edge, waiting for the bridge to lower to call her mother, Nadia Belkacem. The Light turns green, and she is forced forward, the connection severed.
 - **Act II**: Operates on autopilot. Sees people as codes (e.g., 401.9, 785.0).
-- **Act III**: The Shattering. Grid goes down. Her "rhythm" crashes. Collision with Michael Thorne at Ogilvie. The red **$240,500** counter burns out. She sees Michael's face.
+- **Act III**: The Shattering. Grid goes down. Her "rhythm" crashes. Collision with Michael Thorne at Ogilvie. The red debt counter burns out. She sees Michael's face.
 - **The Rescue**: Treats Gabriel Mendoza's superficial shoulder wound using menstrual pads and duct tape (suggested by Sam). 
 - **Act IV (Epilogue)**: *Diane works swiftly.* She still sees diagnoses, but they have faces. She finally calls her mother, Nadia Belkacem.
 
