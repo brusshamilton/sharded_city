@@ -2,13 +2,13 @@
 
 Michael Thorne groaned as he woke, weakly burying his face into the depths of his expensive pillows as the automated blinds of his penthouse bedroom peeled back, flooding the sprawling room with the punishing, blinding glare of the morning sunlight. 
 
-He had slept terribly, tossing and turning long into the early hours of the morning. His head throbbed with a dull, persistent, and entirely unwelcome ache—the undeniable result of pouring two too many glasses of expensive scotch late last night while furiously reviewing the stalled city permit applications for his massive South Branch redevelopment project. He forced himself out of the tangled web of premium silk sheets, aggressively rubbing his face and fighting off a sudden, dizzying wave of nausea as he stumbled across the plush carpeting toward the master bathroom.
+He had slept terribly, tossing and turning long into the early hours of the morning. His head throbbed with a dull, persistent, and entirely unwelcome ache—the undeniable result of staring at bright tablet screens late into the night while furiously reviewing the stalled city permit applications for his massive South Branch redevelopment project. He forced himself out of the tangled web of premium silk sheets, aggressively rubbing his face and fighting off a sudden wave of sheer exhaustion as he stumbled across the plush carpeting toward the master bathroom.
 
-He gripped the edge of the floating vanity and stared at his bleary reflection in the mirror. The dark, heavy bags under his eyes were prominent and unmistakable in the harsh LED lighting. He splashed freezing cold water on his face, taking a slow, steadying breath through his nose until his tense shoulders finally relaxed and his hungover expression hardened into the confident, impenetrable mask he wore to project dominance in the corporate boardroom. 
+He gripped the edge of the floating vanity and stared at his bleary reflection in the mirror. The dark, heavy bags under his eyes were prominent and unmistakable in the harsh LED lighting. He splashed freezing cold water on his face, taking a slow, steadying breath through his nose until his tense shoulders finally relaxed and his exhausted expression hardened into the confident, impenetrable mask he wore to project dominance in the corporate boardroom. 
 
-He left the bathroom and walked down the long, temperature-controlled hallway to the lavish dining suite. Gabriel, his remarkably dedicated young assistant, had already arrived and laid out an elaborate spread of perfectly poached eggs, capers, and smoked salmon on the mahogany table. Michael sat down heavily, the clinking of his silverware sounding obnoxiously loud in the cavernous room. Driven by stubborn habit rather than hunger, he picked at the incredibly rich food, eating slowly and deliberately as nausea twisted his churning stomach. He washed the small bites away with searing black coffee, desperate to coax his sluggish, aching body into functioning. 
+He left the bathroom and walked down the long, temperature-controlled hallway to the lavish dining suite. Gabriel, his remarkably dedicated young assistant, had already arrived and laid out an elaborate spread of perfectly poached eggs, capers, and smoked salmon on the mahogany table. Michael sat down heavily, the clinking of his silverware sounding obnoxiously loud in the cavernous room. Driven by stubborn habit rather than hunger, he picked at the incredibly rich food, eating slowly and deliberately as the crushing stress of his empire sat heavy in his stomach. He washed the small bites away with searing black coffee, desperate to coax his sluggish, over-worked body into functioning. 
 
-Hoping to burn away the remaining alcohol pooling in his system, he went straight to his private indoor pool. He dove into the water unceremoniously, desperate to shock his system awake. He swam aggressively and without rhythm, the heavy physical exertion dragging sharp, desperate breaths from his lungs. 
+Hoping to burn away the remaining exhaustion clinging to his system, he went straight to his private indoor pool. He dove into the water unceremoniously, desperate to shock his system awake. He swam aggressively and without rhythm, the heavy physical exertion dragging sharp, desperate breaths from his lungs. 
 
 He didn't notice Gabriel standing quietly by the door. 
 
@@ -28,12 +28,4 @@ He spent the next four hours entirely consumed by the crushing weight of his emp
 
 By early afternoon, just as his blood sugar began to plummet dangerously, Gabriel silently laid out a beautiful, catered plate of seared tuna niçoise on the terrace table. Michael devoured it methodically while reading an ongoing email thread on his tablet, offering Gabriel absolutely no acknowledgment for the flawless service. 
 
-He wiped his mouth with a linen napkin, tossing the tablet aside. Leaving the empty plate for Gabriel to clear, he poured himself a glass of sparkling water and stretched out on one of the plush terrace loungers. The blistering sun beat down relentlessly, but he simply closed his eyes and attempted to sleep off the last lingering remnants of his hangover.
-
-He rested for nearly an hour before finally pushing himself up. He strapped his two-hundred-thousand-dollar watch securely to his left wrist and checked the time. The afternoon rush strictly approached. It was time to leave for the board meeting. 
-
-He was ready to conquer the day. 
-
-"The car is waiting downstairs, sir," Gabriel said softly. 
-
-Michael offered a curt, dismissive nod. He rose from his desk and marched out of the penthouse. Gabriel followed precisely two steps behind him, remaining perfectly and professionally silent, as the two men stepped into the private elevator to descend to the suffocating heat of the parking garage below. 
+He wiped his mouth with a linen napkin, tossing the tablet aside. Leaving the empty plate for Gabriel to clear, he poured himself a glass of sparkling water and stretched out on one of the plush terrace loungers. The blistering sun beat down relentlessly, but he simply closed his eyes and attempted to sleep off the last lingering remnants of his profound lack of sleep.
