@@ -1,4 +1,4 @@
-# 100_michael
+# 106_michael
 
 Michael sat in his high-backed leather chair before the floor-to-ceiling glass of 500 West Madison, looking down at the sprawling grid of the city. His eyes fixed on the silhouette of the old South Branch Power Station crumbling by the river. It was a blight on the skyline. Soon, he would ensure it was reduced to dust and replaced by a sleek tower of luxury condominiums. 
 
