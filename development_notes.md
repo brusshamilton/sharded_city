@@ -68,7 +68,11 @@ With the rain having cooled the city and the rioters having dispersed the ending
 ### Chekhov's MD
 If we're going to have Diane be a full MD (minus residency) then the law of conservation of detail says we're going to need to use it at some point. Or is it a Red Herring? So far she's just bandaging up Gabriel's fleshwound (with menstrual pads and duct tape, like Sam suggested?).
 
-Maybe there's a situation where Sam's survival instincts are wrong. The correct medical solution is not the obvious one. Something minor that would become major if they followed Sam's lead. This gives Diane a chance to assert herself and go beyond the steps provided for her. Though it's very hard to show something *not* happening, so unless it's something the reader is also expected to know we either need a control group or to fix it before it gets worse.
+Maybe there's a situation where Sam's survival instincts are wrong. The correct medical solution is not the obvious one. Something minor that would become major if they followed Sam's lead. This gives Diane a chance to assert herself and go beyond the steps provided for her. Though it's very hard to show something *not* happening, so unless it's something the reader is also expected to know we either need a control group or to fix it before it gets worse. An example could be choking vs anaphylactic shock.
+
+### The Whale/Terrorist Organization
+
+Could they be communists trying to use the riot as cover for a revolution? The heat/fire is associated with "Red" while the flooding/water is associate with "blue". This seems like a natural analogy to make. This goes further with the theme of the book about the disconnect between the "haves" and "have-nots". But ultimately the story decides that neither side is acceptable. They don't take Michael's boat to the other side and they don't join the rioters in revolution.
 
 ## III. Meta & Writing
 
